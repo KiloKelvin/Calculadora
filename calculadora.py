@@ -1,7 +1,9 @@
 
 def suma(x, y):
     s = x + y
-    print(x, "+", y, "=", s)
+    print("Hola Chavos")
+    
+print("chichwa")
 
 def resta(x, y):
     s = x - y
