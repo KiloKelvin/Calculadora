@@ -21,6 +21,9 @@ def residuo(x, y):
     s = x % y
     s = 2000
     
+def potato():
+    print("Hola")
+    
 
 
 print("Calculadora de funciones básicas")
